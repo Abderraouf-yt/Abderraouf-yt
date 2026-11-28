@@ -1,9 +1,9 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:01696f,100:0c4e54&height=140&section=header&text=Abderraouf%20Yacine%20Toumi&fontSize=32&fontColor=ffffff&fontAlignY=45&desc=AI%20Visibility%20Engineer%20%26%20GEO-SEO%20Specialist%20%7C%20Founder%20%40Findiacs&descSize=15&descAlignY=68&descColor=cedcd8" width="100%" alt="header"/>
+  <img src="./assets/header.svg" width="100%" alt="Abderraouf Yacine Toumi — AI Visibility Engineer &amp; GEO-SEO Specialist | Founder @Findiacs"/>
 
   <img src="https://komarev.com/ghpvc/?username=Abderraouf-yt&color=01696f&style=flat-square&label=Profile+Views" alt="Profile Views"/>
   <img src="https://img.shields.io/github/followers/Abderraouf-yt?style=flat-square&color=01696f&labelColor=1c1b19&label=Followers" alt="Followers"/>
-  <a href="https://abderraouf-yt.info"><img src="https://img.shields.io/badge/abderraouf--yt.info-01696f?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"/></a>
+  <a href="https://abderraouf-yt.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-01696f?style=flat-square&logo=githubpages&logoColor=white" alt="Portfolio"/></a>
   <a href="https://x.com/Abderraouf_yt"><img src="https://img.shields.io/badge/@Abderraouf__yt-1c1b19?style=flat-square&logo=x&logoColor=4f98a3" alt="X"/></a>
   <a href="mailto:contact@abderraouf-yt.info"><img src="https://img.shields.io/badge/contact@abderraouf--yt.info-01696f?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
   <img src="https://img.shields.io/badge/Bordj%20Mena%C3%AFel%2C%20Algeria-1c1b19?style=flat-square&logo=googlemaps&logoColor=01696f" alt="Location"/>
@@ -21,7 +21,7 @@ I am an **AI Visibility Engineer & GEO-SEO Specialist**, **Google Gemini Educato
 - Building AI agents, MCP servers (`got-mcp`, `mcp-hub`), and workflow automation systems.
 - Leading GEO/SEO intelligence and AI citation tooling (`claude-aiseo-geo`, `claude-blog`).
 - Shipping open-source agentic skills and Algerian developer tooling (`antigravity-awesome-skills`, `algeria-states-wilayas`).
-- Website: [abderraouf-yt.info](https://abderraouf-yt.info) · X: [@Abderraouf_yt](https://x.com/Abderraouf_yt) · Contact: [contact@abderraouf-yt.info](mailto:contact@abderraouf-yt.info)
+- Portfolio: [abderraouf-yt.github.io/portfolio](https://abderraouf-yt.github.io/portfolio/) · X: [@Abderraouf_yt](https://x.com/Abderraouf_yt) · Contact: [contact@abderraouf-yt.info](mailto:contact@abderraouf-yt.info)
 
 ---
 
@@ -121,7 +121,7 @@ I am an **AI Visibility Engineer & GEO-SEO Specialist**, **Google Gemini Educato
 </h2>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Abderraouf-yt&theme=github-compact&hide_border=true&bg_color=0d1117&color=4f98a3&line=01696f&point=cedcd8" width="100%" alt="Contribution Activity Graph"/>
+  <img src="https://streak-stats.demolab.com?user=Abderraouf-yt&theme=dark&hide_border=true&background=0d1117&ring=01696f&fire=4f98a3&currStreakLabel=cedcd8" alt="GitHub Streak Stats"/>
 </div>
 
 ---
@@ -205,5 +205,5 @@ I run scored, 6-dimension GEO audits and deliver **ready-to-deploy fix files** �
 ---
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0c4e54,100:01696f&height=80&section=footer" width="100%" alt="footer"/>
+  <img src="./assets/footer.svg" width="100%" alt="footer"/>
 </div>
