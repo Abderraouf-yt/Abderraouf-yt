@@ -48,6 +48,12 @@
 
 </div>
 
+<div align="center">
+
+**Upstream:** [`repo-readiness-auditor`](https://github.com/Abderraouf-yt/repo-readiness-auditor) is proposed to Vercel's official agent-skills registry — [vercel-labs/agent-skills#153](https://github.com/vercel-labs/agent-skills/pull/153)
+
+</div>
+
 <details>
 <summary><b>More originals — same standard, earlier or smaller</b></summary>
 
