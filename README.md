@@ -24,15 +24,18 @@
   Start Here — Problem → Fix
 </h2>
 
-| You keep hitting… | Give it to… | It fixes it by… |
-|---|---|---|
-| "My AI agent spits one confident answer with no receipts — I can't tell a guess from a deduction." | **[got-mcp](https://github.com/Abderraouf-yt/got-mcp)** `TypeScript · MCP` | A Graph-of-Thoughts MCP server: branches, merges, prunes dead ends, and exports an auditable reasoning trace. 23 tools. |
-| "Every AI coding tool wants its own copy of my skills — five clients, five setups." | **[skill7](https://github.com/Abderraouf-yt/skill7)** `JavaScript · MCP` | One MCP server exposes 634+ curated AI skills to Gemini CLI, Claude, Cursor, VS Code Copilot, and any MCP client. One-click setup. |
-| "I'm about to go public and I fear a secret or `.env` is sitting somewhere in the repo." | **[repo-readiness-auditor](https://github.com/Abderraouf-yt/repo-readiness-auditor)** `AI skill` | Audits local or remote repos for leaked secrets, dangerous files, missing `SECURITY.md`/`CI`, bad layout — across 16+ stacks. |
-| "Dependabot opened 20 PRs — I'm clicking *Update branch* twenty times." | **[github-pr-updater](https://github.com/Abderraouf-yt/github-pr-updater)** `PowerShell` | Dependency-free script that bulk-rebases every open PR via REST, no `gh` CLI needed, author-filterable. |
-| "300 files named `IMG_2024 (7).jpg` and no sane way to batch rename them." | **[file-renamer-gui](https://github.com/Abderraouf-yt/file-renamer-gui)** `Python` | Drag-and-drop batch renamer: prefix/suffix, spaces → underscores, dry-run preview, pytest + CI on the core. |
-| "The SOC 2 auditor wants PR-review and branch-protection evidence — screenshotting for days." | **[ComplianceGather](https://github.com/Abderraouf-yt/ComplianceGather)** `Python · FastAPI` | Automatic SOC 2 evidence collection from GitHub PR reviews and branch protection rules. |
-| "Every Fiverr niche looks profitable until I've spent two evenings scoring it in a spreadsheet." | **[Niche2Gig](https://github.com/Abderraouf-yt/Niche2Gig)** `TypeScript` | Scores niches on demand, competition, price, and trend with weights you control — turns research into a 0–100 opportunity. |
+**Your AI agents**
+- **[got-mcp](https://github.com/Abderraouf-yt/got-mcp)** `TypeScript · MCP` — *"My agent spits one confident answer with no receipts — I can't tell a guess from a deduction."* Graph-of-Thoughts MCP server: branches, merges, prunes dead ends and exports an auditable reasoning trace (23 tools).
+- **[skill7](https://github.com/Abderraouf-yt/skill7)** `JavaScript · MCP` — *"Every AI coding tool wants its own copy of my skills — five clients, five setups."* One MCP server exposes 634+ curated AI skills to Gemini CLI, Claude, Cursor, VS Code Copilot and any MCP client. One-click setup.
+
+**Your repo, before you go public**
+- **[repo-readiness-auditor](https://github.com/Abderraouf-yt/repo-readiness-auditor)** `AI skill` — *"I'm about to go public and I fear a secret or `.env` is sitting somewhere in the repo."* Audits local or remote repos for leaked secrets, dangerous files, missing `SECURITY.md`/CI, bad layout — across 16+ stacks.
+- **[github-pr-updater](https://github.com/Abderraouf-yt/github-pr-updater)** `PowerShell` — *"Dependabot opened 20 PRs — I'm clicking Update branch twenty times."* Dependency-free script that bulk-rebases every open PR via REST, no `gh` CLI needed, author-filterable.
+
+**The rest of your day**
+- **[file-renamer-gui](https://github.com/Abderraouf-yt/file-renamer-gui)** `Python` — *"300 files named `IMG_2024 (7).jpg` and no sane way to batch rename them."* Drag-and-drop batch renamer: prefix/suffix, spaces → underscores, dry-run preview, pytest + CI on the core.
+- **[ComplianceGather](https://github.com/Abderraouf-yt/ComplianceGather)** `Python · FastAPI` — *"The SOC 2 auditor wants PR-review and branch-protection evidence — screenshotting for days."* Automatic SOC 2 evidence collection from GitHub PR reviews and branch protection rules.
+- **[Niche2Gig](https://github.com/Abderraouf-yt/Niche2Gig)** `TypeScript` — *"Every Fiverr niche looks profitable until I've spent two evenings scoring it in a spreadsheet."* Scores niches on demand, competition, price and trend with weights you control — a clear 0–100 opportunity.
 
 <div align="center">
 
@@ -50,12 +53,10 @@
 
 <br>
 
-| Repo | What it solves |
-|---|---|
-| **[Build-Data-libs](https://github.com/Abderraouf-yt/Build-Data-libs)** `Python` | Brainstorm → WHOIS availability check → SEO metrics, a saved pipeline for domain & keyword research. |
-| **[gsd-workflow-hub](https://github.com/Abderraouf-yt/gsd-workflow-hub)** `HTML` | Plain-language guide + decision-tree wizard for non-technical users of the GSD workflow — no terminal required. |
-| **[universal-mcp-bridge](https://github.com/Abderraouf-yt/universal-mcp-bridge)** `TypeScript` | One master MCP config, synced to every AI client — no more six files drifting out of date. |
-| **[github-best-practices](https://github.com/Abderraouf-yt/github-best-practices)** `AI skill` | A 2026-tested checklist an AI agent runs through to configure a GitHub repo securely. |
+- **[Build-Data-libs](https://github.com/Abderraouf-yt/Build-Data-libs)** `Python` — Brainstorm → WHOIS availability check → SEO metrics: a saved pipeline for domain & keyword research.
+- **[gsd-workflow-hub](https://github.com/Abderraouf-yt/gsd-workflow-hub)** `HTML` — Plain-language guide + decision-tree wizard for non-technical users of the GSD workflow; no terminal required.
+- **[universal-mcp-bridge](https://github.com/Abderraouf-yt/universal-mcp-bridge)** `TypeScript` — One master MCP config, synced to every AI client; no more six files drifting out of date.
+- **[github-best-practices](https://github.com/Abderraouf-yt/github-best-practices)** `AI skill` — A 2026-tested checklist an AI agent runs through to configure a GitHub repo securely.
 
 </details>
 
