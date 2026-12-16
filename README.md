@@ -15,7 +15,7 @@
 
 ---
 
-> **Everything listed below is original work** — no forks, no mirrors, no re-uploads. Each project is on GitHub under my name, most ship with CI, and every one starts from a real problem someone keeps hitting.
+> **No forks on this page.** Everything below is original work I wrote and maintain — no mirrors, no re-uploads. 11 projects, each one starts from a specific nuisance and most ship with CI.
 
 ---
 
@@ -26,13 +26,24 @@
 
 | You keep hitting… | Give it to… | It fixes it by… |
 |---|---|---|
-| "My AI agent has no way to show *how* it got that answer — it just spits one confident line." | **[got-mcp](https://github.com/Abderraouf-yt/got-mcp)** `TypeScript · npm` | A Graph-of-Thoughts MCP server: branches, merges, prunes dead ends, and exports an auditable reasoning trace. 23 tools. |
-| "I hunt for six client configs and set up skills in five different AI coding tools every time." | **[skill7](https://github.com/Abderraouf-yt/skill7)** `JavaScript · npm` | One MCP server exposes 634+ curated AI skills to Gemini CLI, Claude, Cursor, VS Code Copilot, and any MCP client. One-click setup. |
-| "I'm about to push a repo and realise secrets, `.env`, `node_modules` may be inside — after 200 commits." | **[repo-readiness-auditor](https://github.com/Abderraouf-yt/repo-readiness-auditor)** `AI skill` | Audits local or remote repos for leaked secrets, dangerous files, missing `SECURITY.md`/`CI`, bad layout — across 16+ stacks. |
-| "Dependabot dropped 20 PRs — I'm clicking *Update branch* twenty times." | **[github-pr-updater](https://github.com/Abderraouf-yt/github-pr-updater)** `PowerShell` | Dependency-free script that bulk-rebases every open PR via REST, no `gh` CLI installed, author-filterable. |
-| "My 'download' folder has 300 files named `IMG_2024 (7).jpg`." | **[file-renamer-gui](https://github.com/Abderraouf-yt/file-renamer-gui)** `Python` | Drag-and-drop batch renamer: add prefix/suffix, swap spaces for underscores, dry-run first, plus a pytest+CI-backed core. |
-| "My portfolio says shell commands were run, but I can't fake the evidence." | **[ComplianceGather](https://github.com/Abderraouf-yt/ComplianceGather)** `Python · FastAPI` | Automated SOC 2 evidence collection from GitHub PR reviews + branch protection — the boring audit you hate doing by hand. |
-| "I don't know which Fiverr niche is worth the effort." | **[Niche2Gig](https://github.com/Abderraouf-yt/Niche2Gig)** `TypeScript` | Scores niches on demand, competition, price, and trend with weights you control — turns research into a clear 0–100 opportunity. |
+| "My AI agent spits one confident answer with no receipts — I can't tell a guess from a deduction." | **[got-mcp](https://github.com/Abderraouf-yt/got-mcp)** `TypeScript · MCP` | A Graph-of-Thoughts MCP server: branches, merges, prunes dead ends, and exports an auditable reasoning trace. 23 tools. |
+| "Every AI coding tool wants its own copy of my skills — five clients, five setups." | **[skill7](https://github.com/Abderraouf-yt/skill7)** `JavaScript · MCP` | One MCP server exposes 634+ curated AI skills to Gemini CLI, Claude, Cursor, VS Code Copilot, and any MCP client. One-click setup. |
+| "I'm about to go public and I fear a secret or `.env` is sitting somewhere in the repo." | **[repo-readiness-auditor](https://github.com/Abderraouf-yt/repo-readiness-auditor)** `AI skill` | Audits local or remote repos for leaked secrets, dangerous files, missing `SECURITY.md`/`CI`, bad layout — across 16+ stacks. |
+| "Dependabot opened 20 PRs — I'm clicking *Update branch* twenty times." | **[github-pr-updater](https://github.com/Abderraouf-yt/github-pr-updater)** `PowerShell` | Dependency-free script that bulk-rebases every open PR via REST, no `gh` CLI needed, author-filterable. |
+| "300 files named `IMG_2024 (7).jpg` and no sane way to batch rename them." | **[file-renamer-gui](https://github.com/Abderraouf-yt/file-renamer-gui)** `Python` | Drag-and-drop batch renamer: prefix/suffix, spaces → underscores, dry-run preview, pytest + CI on the core. |
+| "The SOC 2 auditor wants PR-review and branch-protection evidence — screenshotting for days." | **[ComplianceGather](https://github.com/Abderraouf-yt/ComplianceGather)** `Python · FastAPI` | Automatic SOC 2 evidence collection from GitHub PR reviews and branch protection rules. |
+| "Every Fiverr niche looks profitable until I've spent two evenings scoring it in a spreadsheet." | **[Niche2Gig](https://github.com/Abderraouf-yt/Niche2Gig)** `TypeScript` | Scores niches on demand, competition, price, and trend with weights you control — turns research into a 0–100 opportunity. |
+
+<div align="center">
+
+**Shipped &amp; live on npm:**
+
+<a href="https://www.npmjs.com/package/@abderraouf-yt/got-mcp"><img src="https://img.shields.io/npm/v/@abderraouf-yt/got-mcp?style=flat-square&label=got-mcp&color=01696f" alt="got-mcp on npm"/></a>
+<a href="https://www.npmjs.com/package/skill7"><img src="https://img.shields.io/npm/v/skill7?style=flat-square&label=skill7&color=01696f" alt="skill7 on npm"/></a>
+<a href="https://www.npmjs.com/package/@abderraouf-yt/got-mcp"><img src="https://img.shields.io/npm/dm/@abderraouf-yt/got-mcp?style=flat-square&color=0c4e54&label=got-mcp%20dl%2Fmo" alt="got-mcp monthly downloads"/></a>
+<a href="https://www.npmjs.com/package/skill7"><img src="https://img.shields.io/npm/dm/skill7?style=flat-square&color=0c4e54&label=skill7%20dl%2Fmo" alt="skill7 monthly downloads"/></a>
+
+</div>
 
 <details>
 <summary><b>More originals — same standard, earlier or smaller</b></summary>
@@ -47,6 +58,17 @@
 | **[github-best-practices](https://github.com/Abderraouf-yt/github-best-practices)** `AI skill` | A 2026-tested checklist an AI agent runs through to configure a GitHub repo securely. |
 
 </details>
+
+---
+
+<h2>
+  <img src="https://api.iconify.design/ph/target-bold.svg?color=%234f98a3" width="26" height="26" alt="Target"/>
+  How I Pick What to Build
+</h2>
+
+- **Small and specific.** If the problem can't be said in one sentence, it isn't a project yet.
+- **Felt, not imagined.** Every project comes from an annoyance I hit myself or kept reading about in issues — no trend-chasing.
+- **It has to end.** A tool ships when the annoyance is gone, not when the repo looks impressive.
 
 ---
 
@@ -165,6 +187,12 @@ I run scored, 6-dimension GEO audits and deliver **ready-to-deploy fix files** �
 </div>
 
 ---
+
+<div align="center">
+
+**If one of these saves you an afternoon:** ⭐ star the repo · 👤 [follow](https://github.com/Abderraouf-yt?tab=followers) for the next small tool.
+
+</div>
 
 <div align="center">
   <img src="./assets/footer.svg" width="100%" alt="footer"/>
