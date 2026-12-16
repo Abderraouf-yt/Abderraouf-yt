@@ -10,60 +10,41 @@
 
   **AI Visibility Engineer & GEO-SEO Specialist · Google Gemini Educator · Founder @Findiacs**
 
-  *I make brands citable inside ChatGPT, Perplexity, and Google AI Overviews — and build the agentic tooling that does it at scale.*
+  *I build small, sharp tools for the annoyances that waste developer hours — and the agentic plumbing to run them at scale.*
 </div>
 
 ---
 
-<h2>
-  <img src="https://api.iconify.design/ph/user-circle-bold.svg?color=%234f98a3" width="26" height="26" alt="About"/>
-  About Me
-</h2>
-
-I am an **AI Visibility Engineer & GEO-SEO Specialist**, **Google Gemini Educator**, and **Founder @Findiacs**, based in **Bordj Menaïel, Algeria**.
-
-- Building AI agents, MCP servers (`got-mcp`, `skill7`), and workflow automation systems.
-- Leading GEO/SEO intelligence and AI citation tooling (`claude-aiseo-geo`, `claude-blog`).
-- Shipping open-source agentic skills and Algerian developer tooling (`antigravity-awesome-skills`, `algeria-states-wilayas`).
-- Portfolio: [abderraouf-yt.github.io/portfolio](https://abderraouf-yt.github.io/portfolio/) · X: [@Abderraouf_yt](https://x.com/Abderraouf_yt) · Contact: [contact@abderraouf-yt.info](mailto:contact@abderraouf-yt.info)
+> **Everything listed below is original work** — no forks, no mirrors, no re-uploads. Each project is on GitHub under my name, most ship with CI, and every one starts from a real problem someone keeps hitting.
 
 ---
 
 <h2>
-  <img src="https://api.iconify.design/ph/star-bold.svg?color=%234f98a3" width="26" height="26" alt="Projects"/>
-  Featured Original Work
+  <img src="https://api.iconify.design/ph/lightning-bold.svg?color=%234f98a3" width="26" height="26" alt="Problem"/>
+  Start Here — Problem → Fix
 </h2>
 
-| Project | Description | Stack |
+| You keep hitting… | Give it to… | It fixes it by… |
 |---|---|---|
-| [got-mcp](https://github.com/Abderraouf-yt/got-mcp) | Graph of Thoughts MCP server for bounded, auditable agent reasoning | `TypeScript` `MCP` |
-| [skill7](https://github.com/Abderraouf-yt/skill7) | Universal MCP server: 634+ AI development skills across major coding environments | `JavaScript` `MCP` |
-| [claude-aiseo-geo](https://github.com/Abderraouf-yt/claude-aiseo-geo) | Universal SEO & GEO/AEO skill suite (25 sub-skills + 18 sub-agents) | `GEO` `SEO` |
-| [claude-blog](https://github.com/Abderraouf-yt/claude-blog) | 30 sub-skills & 5 agents dual-optimized for Google rankings and AI citations | `GEO` `Content` |
-| [algeria-states-wilayas](https://github.com/Abderraouf-yt/algeria-states-wilayas) | Algeria's 69 wilayas, 538 dairas & 1,541 communes with Arabic/French search | `Python` `TypeScript` |
-| [antigravity-awesome-skills](https://github.com/Abderraouf-yt/antigravity-awesome-skills) | Collection of 500+ agentic skills for Claude Code, Antigravity, and Cursor | `Skills` `AI Agents` |
+| "My AI agent has no way to show *how* it got that answer — it just spits one confident line." | **[got-mcp](https://github.com/Abderraouf-yt/got-mcp)** `TypeScript · npm` | A Graph-of-Thoughts MCP server: branches, merges, prunes dead ends, and exports an auditable reasoning trace. 23 tools. |
+| "I hunt for six client configs and set up skills in five different AI coding tools every time." | **[skill7](https://github.com/Abderraouf-yt/skill7)** `JavaScript · npm` | One MCP server exposes 634+ curated AI skills to Gemini CLI, Claude, Cursor, VS Code Copilot, and any MCP client. One-click setup. |
+| "I'm about to push a repo and realise secrets, `.env`, `node_modules` may be inside — after 200 commits." | **[repo-readiness-auditor](https://github.com/Abderraouf-yt/repo-readiness-auditor)** `AI skill` | Audits local or remote repos for leaked secrets, dangerous files, missing `SECURITY.md`/`CI`, bad layout — across 16+ stacks. |
+| "Dependabot dropped 20 PRs — I'm clicking *Update branch* twenty times." | **[github-pr-updater](https://github.com/Abderraouf-yt/github-pr-updater)** `PowerShell` | Dependency-free script that bulk-rebases every open PR via REST, no `gh` CLI installed, author-filterable. |
+| "My 'download' folder has 300 files named `IMG_2024 (7).jpg`." | **[file-renamer-gui](https://github.com/Abderraouf-yt/file-renamer-gui)** `Python` | Drag-and-drop batch renamer: add prefix/suffix, swap spaces for underscores, dry-run first, plus a pytest+CI-backed core. |
+| "My portfolio says shell commands were run, but I can't fake the evidence." | **[ComplianceGather](https://github.com/Abderraouf-yt/ComplianceGather)** `Python · FastAPI` | Automated SOC 2 evidence collection from GitHub PR reviews + branch protection — the boring audit you hate doing by hand. |
+| "I don't know which Fiverr niche is worth the effort." | **[Niche2Gig](https://github.com/Abderraouf-yt/Niche2Gig)** `TypeScript` | Scores niches on demand, competition, price, and trend with weights you control — turns research into a clear 0–100 opportunity. |
 
 <details>
-<summary><b>More builds & curated collections</b> — click to expand</summary>
+<summary><b>More originals — same standard, earlier or smaller</b></summary>
 
 <br>
 
-| Repo | Focus |
+| Repo | What it solves |
 |---|---|
-| [mcp-hub](https://github.com/Abderraouf-yt/mcp-hub) | Self-hosted MCP management dashboard |
-| [universal-mcp-bridge](https://github.com/Abderraouf-yt/universal-mcp-bridge) | MCP ecosystem configuration manager |
-| [gsd-workflow-hub](https://github.com/Abderraouf-yt/gsd-workflow-hub) | Structured spec-driven workflow hub |
-| [google-maps-scraper-kit](https://github.com/Abderraouf-yt/google-maps-scraper-kit) | Open-source local Google Maps intelligence automation |
-| [Build-Data-libs](https://github.com/Abderraouf-yt/Build-Data-libs) | AI and SEO workflow automation pipeline |
-| [repo-readiness-auditor](https://github.com/Abderraouf-yt/repo-readiness-auditor) | GitHub readiness and security auditing |
-| [github-best-practices](https://github.com/Abderraouf-yt/github-best-practices) | GitHub workflows, security, and automation guidance |
-| [github-pr-updater](https://github.com/Abderraouf-yt/github-pr-updater) | PR branch update automation via GitHub REST API |
-| [ComplianceGather](https://github.com/Abderraouf-yt/ComplianceGather) | Automated SOC 2 compliance evidence collection |
-| [OpenMemory](https://github.com/Abderraouf-yt/OpenMemory) | Local persistent memory store for LLM applications (fork) |
-| [open-claude-cowork](https://github.com/Abderraouf-yt/open-claude-cowork) | Open-source Claude Cowork with 500+ SaaS integrations (fork) |
-| [impeccable](https://github.com/Abderraouf-yt/impeccable) | Design language that makes your AI harness better at design (fork) |
-| [Invio](https://github.com/Abderraouf-yt/Invio) | Self-hosted invoicing without the bloat (fork) |
-| [caveman](https://github.com/Abderraouf-yt/caveman) | Claude Code skill that cuts token usage (fork) |
+| **[Build-Data-libs](https://github.com/Abderraouf-yt/Build-Data-libs)** `Python` | Brainstorm → WHOIS availability check → SEO metrics, a saved pipeline for domain & keyword research. |
+| **[gsd-workflow-hub](https://github.com/Abderraouf-yt/gsd-workflow-hub)** `HTML` | Plain-language guide + decision-tree wizard for non-technical users of the GSD workflow — no terminal required. |
+| **[universal-mcp-bridge](https://github.com/Abderraouf-yt/universal-mcp-bridge)** `TypeScript` | One master MCP config, synced to every AI client — no more six files drifting out of date. |
+| **[github-best-practices](https://github.com/Abderraouf-yt/github-best-practices)** `AI skill` | A 2026-tested checklist an AI agent runs through to configure a GitHub repo securely. |
 
 </details>
 
@@ -78,50 +59,43 @@ I am an **AI Visibility Engineer & GEO-SEO Specialist**, **Google Gemini Educato
 ![Python](https://img.shields.io/badge/Python-1c1b19?style=flat-square&logo=python&logoColor=4f98a3)
 ![TypeScript](https://img.shields.io/badge/TypeScript-1c1b19?style=flat-square&logo=typescript&logoColor=4f98a3)
 ![JavaScript](https://img.shields.io/badge/JavaScript-1c1b19?style=flat-square&logo=javascript&logoColor=e8af34)
-![Shell](https://img.shields.io/badge/Shell-1c1b19?style=flat-square&logo=gnubash&logoColor=6daa45)
 ![PowerShell](https://img.shields.io/badge/PowerShell-1c1b19?style=flat-square&logo=powershell&logoColor=5591c7)
+![Shell](https://img.shields.io/badge/Shell-1c1b19?style=flat-square&logo=gnubash&logoColor=6daa45)
 
-**Frameworks & Platforms**
-![Next.js](https://img.shields.io/badge/Next.js-1c1b19?style=flat-square&logo=nextdotjs&logoColor=white)
-![Django](https://img.shields.io/badge/Django-1c1b19?style=flat-square&logo=django&logoColor=6daa45)
+**Platforms & Frameworks**
 ![FastAPI](https://img.shields.io/badge/FastAPI-1c1b19?style=flat-square&logo=fastapi&logoColor=4f98a3)
+![Next.js](https://img.shields.io/badge/Next.js-1c1b19?style=flat-square&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-1c1b19?style=flat-square&logo=react&logoColor=4f98a3)
 ![Docker](https://img.shields.io/badge/Docker-1c1b19?style=flat-square&logo=docker&logoColor=5591c7)
 ![n8n](https://img.shields.io/badge/n8n-1c1b19?style=flat-square&logo=n8n&logoColor=bb653b)
 
-**AI & LLM Tools**
+**AI & Agents**
+![MCP](https://img.shields.io/badge/Model_Context_Protocol-1c1b19?style=flat-square&logo=openai&logoColor=4f98a3)
 ![Claude](https://img.shields.io/badge/Claude-1c1b19?style=flat-square&logo=anthropic&logoColor=bb653b)
 ![Gemini](https://img.shields.io/badge/Gemini-1c1b19?style=flat-square&logo=google&logoColor=4f98a3)
 ![LangChain](https://img.shields.io/badge/LangChain-1c1b19?style=flat-square&logo=chainlink&logoColor=6daa45)
-![MCP](https://img.shields.io/badge/Model_Context_Protocol-1c1b19?style=flat-square&logo=openai&logoColor=4f98a3)
 
 ---
 
 <h2>
   <img src="https://api.iconify.design/ph/chart-line-up-bold.svg?color=%234f98a3" width="26" height="26" alt="Activity"/>
-  Contribution Activity
+  Activity
 </h2>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Abderraouf-yt&bg_color=0d1117&color=4f98a3&line=01696f&point=cedcd8&area=true&hide_border=true" alt="Contribution Graph"/>
-</div>
-<div align="center">
   <img src="https://streak-stats.demolab.com?user=Abderraouf-yt&theme=dark&hide_border=true&background=0d1117&ring=01696f&fire=4f98a3&currStreakLabel=cedcd8" alt="GitHub Streak Stats"/>
-</div>
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Abderraouf-yt&theme=algolia&no-frame=true&no-bg=true&column=8" alt="GitHub Trophies"/>
 </div>
 
 ---
 
 <h2>
-  <img src="https://api.iconify.design/ph/lightning-bold.svg?color=%234f98a3" width="26" height="26" alt="Explore"/>
+  <img src="https://api.iconify.design/ph/lightbulb-bold.svg?color=%234f98a3" width="26" height="26" alt="Explore"/>
   Currently Exploring
 </h2>
 
-- Graph of Thought reasoning architectures.
-- Multi-agent orchestration with CrewAI and LangChain.
-- Docker-based self-hosted AI infrastructure.
+- Graph-of-Thought reasoning architectures and bounded agent loops.
+- Multi-agent orchestration (CrewAI, LangChain).
+- Docker-based, self-hosted AI infrastructure.
 - GEO/SEO intelligence for the Algerian market.
 - Administrative process automation for Algerian institutions.
 
@@ -180,7 +154,7 @@ I run scored, 6-dimension GEO audits and deliver **ready-to-deploy fix files** �
 
 ![Stripe](https://img.shields.io/badge/Stripe-84%2F100-01696f?style=flat-square&label=Stripe&labelColor=1c1b19)
 ![Linear](https://img.shields.io/badge/Linear-69%2F100-4f98a3?style=flat-square&label=Linear&labelColor=1c1b19)
-![The Sill](https://img.shields.io/badge/The%20Sill-53%2F100-cedcd8?style=flat-square&label=The%20Sill&labelColor=1c1b19&color=6b7280)
+![The Sill](https://img.shields.io/badge/The%20Sill-53%2F100-cedcd8?style=flat-square&label=The%20Sill&labelColor=1c1b19)
 
 </div>
 
