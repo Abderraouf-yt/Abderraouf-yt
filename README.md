@@ -7,6 +7,10 @@
   <a href="https://x.com/Abderraouf_yt"><img src="https://img.shields.io/badge/@Abderraouf__yt-1c1b19?style=flat-square&logo=x&logoColor=4f98a3" alt="X"/></a>
   <a href="mailto:contact@abderraouf-yt.info"><img src="https://img.shields.io/badge/contact@abderraouf--yt.info-01696f?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
   <img src="https://img.shields.io/badge/Bordj%20Mena%C3%AFel%2C%20Algeria-1c1b19?style=flat-square&logo=googlemaps&logoColor=01696f" alt="Location"/>
+
+  **AI Visibility Engineer & GEO-SEO Specialist · Google Gemini Educator · Founder @Findiacs**
+
+  *I make brands citable inside ChatGPT, Perplexity, and Google AI Overviews — and build the agentic tooling that does it at scale.*
 </div>
 
 ---
@@ -18,7 +22,7 @@
 
 I am an **AI Visibility Engineer & GEO-SEO Specialist**, **Google Gemini Educator**, and **Founder @Findiacs**, based in **Bordj Menaïel, Algeria**.
 
-- Building AI agents, MCP servers (`got-mcp`, `mcp-hub`), and workflow automation systems.
+- Building AI agents, MCP servers (`got-mcp`, `skill7`), and workflow automation systems.
 - Leading GEO/SEO intelligence and AI citation tooling (`claude-aiseo-geo`, `claude-blog`).
 - Shipping open-source agentic skills and Algerian developer tooling (`antigravity-awesome-skills`, `algeria-states-wilayas`).
 - Portfolio: [abderraouf-yt.github.io/portfolio](https://abderraouf-yt.github.io/portfolio/) · X: [@Abderraouf_yt](https://x.com/Abderraouf_yt) · Contact: [contact@abderraouf-yt.info](mailto:contact@abderraouf-yt.info)
@@ -27,63 +31,41 @@ I am an **AI Visibility Engineer & GEO-SEO Specialist**, **Google Gemini Educato
 
 <h2>
   <img src="https://api.iconify.design/ph/star-bold.svg?color=%234f98a3" width="26" height="26" alt="Projects"/>
-  Featured Projects
+  Featured Original Work
 </h2>
 
 | Project | Description | Stack |
 |---|---|---|
-| [antigravity-awesome-skills](https://github.com/Abderraouf-yt/antigravity-awesome-skills) | Collection of 500+ agentic skills for Claude Code, Antigravity, and Cursor | `Skills` `AI Agents` |
-| [claude-aiseo-geo](https://github.com/Abderraouf-yt/claude-aiseo-geo) | Universal SEO & GEO/AEO skill suite (25 sub-skills + 18 sub-agents) | `GEO` `SEO` |
 | [got-mcp](https://github.com/Abderraouf-yt/got-mcp) | Graph of Thoughts MCP server for bounded, auditable agent reasoning | `TypeScript` `MCP` |
-| [algeria-states-wilayas](https://github.com/Abderraouf-yt/algeria-states-wilayas) | Algeria's 69 wilayas, 538 dairas & 1,541 communes with Arabic/French search | `Python` `TypeScript` |
+| [skill7](https://github.com/Abderraouf-yt/skill7) | Universal MCP server: 634+ AI development skills across major coding environments | `JavaScript` `MCP` |
+| [claude-aiseo-geo](https://github.com/Abderraouf-yt/claude-aiseo-geo) | Universal SEO & GEO/AEO skill suite (25 sub-skills + 18 sub-agents) | `GEO` `SEO` |
 | [claude-blog](https://github.com/Abderraouf-yt/claude-blog) | 30 sub-skills & 5 agents dual-optimized for Google rankings and AI citations | `GEO` `Content` |
-| [skill7](https://github.com/Abderraouf-yt/skill7) | Universal MCP server for AI development skills across major coding environments | `JavaScript` `MCP` |
+| [algeria-states-wilayas](https://github.com/Abderraouf-yt/algeria-states-wilayas) | Algeria's 69 wilayas, 538 dairas & 1,541 communes with Arabic/French search | `Python` `TypeScript` |
+| [antigravity-awesome-skills](https://github.com/Abderraouf-yt/antigravity-awesome-skills) | Collection of 500+ agentic skills for Claude Code, Antigravity, and Cursor | `Skills` `AI Agents` |
 
----
+<details>
+<summary><b>More builds & curated collections</b> — click to expand</summary>
 
-<h2>
-  <img src="https://api.iconify.design/ph/folder-open-bold.svg?color=%234f98a3" width="26" height="26" alt="Index"/>
-  Repository Index
-</h2>
-
-<h3>
-  <img src="https://api.iconify.design/ph/robot-bold.svg?color=%234f98a3" width="20" height="20" alt="AI"/>
-  AI, Agents &amp; MCP
-</h3>
+<br>
 
 | Repo | Focus |
 |---|---|
-| [antigravity-awesome-skills](https://github.com/Abderraouf-yt/antigravity-awesome-skills) | 500+ battle-tested skills for Claude Code, Antigravity &amp; Cursor |
-| [got-mcp](https://github.com/Abderraouf-yt/got-mcp) | Graph of Thoughts reasoning server for AI agents |
-| [skill7](https://github.com/Abderraouf-yt/skill7) | Universal MCP server for AI development workflows |
 | [mcp-hub](https://github.com/Abderraouf-yt/mcp-hub) | Self-hosted MCP management dashboard |
 | [universal-mcp-bridge](https://github.com/Abderraouf-yt/universal-mcp-bridge) | MCP ecosystem configuration manager |
 | [gsd-workflow-hub](https://github.com/Abderraouf-yt/gsd-workflow-hub) | Structured spec-driven workflow hub |
-
-<h3>
-  <img src="https://api.iconify.design/ph/magnifying-glass-bold.svg?color=%234f98a3" width="20" height="20" alt="GEO-SEO"/>
-  GEO, SEO &amp; Growth
-</h3>
-
-| Repo | Focus |
-|---|---|
-| [claude-aiseo-geo](https://github.com/Abderraouf-yt/claude-aiseo-geo) | Technical SEO, E-E-A-T, schema, and GEO/AEO audit suite |
-| [claude-blog](https://github.com/Abderraouf-yt/claude-blog) | Dual-optimized blog delivery for Google &amp; AI citations |
 | [google-maps-scraper-kit](https://github.com/Abderraouf-yt/google-maps-scraper-kit) | Open-source local Google Maps intelligence automation |
 | [Build-Data-libs](https://github.com/Abderraouf-yt/Build-Data-libs) | AI and SEO workflow automation pipeline |
-
-<h3>
-  <img src="https://api.iconify.design/ph/wrench-bold.svg?color=%234f98a3" width="20" height="20" alt="Automation"/>
-  Automation, Data &amp; DevTools
-</h3>
-
-| Repo | Focus |
-|---|---|
-| [algeria-states-wilayas](https://github.com/Abderraouf-yt/algeria-states-wilayas) | Algerian administrative boundaries in Python &amp; TypeScript |
 | [repo-readiness-auditor](https://github.com/Abderraouf-yt/repo-readiness-auditor) | GitHub readiness and security auditing |
 | [github-best-practices](https://github.com/Abderraouf-yt/github-best-practices) | GitHub workflows, security, and automation guidance |
 | [github-pr-updater](https://github.com/Abderraouf-yt/github-pr-updater) | PR branch update automation via GitHub REST API |
 | [ComplianceGather](https://github.com/Abderraouf-yt/ComplianceGather) | Automated SOC 2 compliance evidence collection |
+| [OpenMemory](https://github.com/Abderraouf-yt/OpenMemory) | Local persistent memory store for LLM applications (fork) |
+| [open-claude-cowork](https://github.com/Abderraouf-yt/open-claude-cowork) | Open-source Claude Cowork with 500+ SaaS integrations (fork) |
+| [impeccable](https://github.com/Abderraouf-yt/impeccable) | Design language that makes your AI harness better at design (fork) |
+| [Invio](https://github.com/Abderraouf-yt/Invio) | Self-hosted invoicing without the bloat (fork) |
+| [caveman](https://github.com/Abderraouf-yt/caveman) | Claude Code skill that cuts token usage (fork) |
+
+</details>
 
 ---
 
@@ -121,7 +103,13 @@ I am an **AI Visibility Engineer & GEO-SEO Specialist**, **Google Gemini Educato
 </h2>
 
 <div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Abderraouf-yt&bg_color=0d1117&color=4f98a3&line=01696f&point=cedcd8&area=true&hide_border=true" alt="Contribution Graph"/>
+</div>
+<div align="center">
   <img src="https://streak-stats.demolab.com?user=Abderraouf-yt&theme=dark&hide_border=true&background=0d1117&ring=01696f&fire=4f98a3&currStreakLabel=cedcd8" alt="GitHub Streak Stats"/>
+</div>
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Abderraouf-yt&theme=algolia&no-frame=true&no-bg=true&column=8" alt="GitHub Trophies"/>
 </div>
 
 ---
